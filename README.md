@@ -489,7 +489,7 @@ mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="in
 
 ## 👤 Author
 
-**Uttam Singh** — [@Uttam1225](https://github.com/Uttam1225)
+**Rachna Kumari** — [@Rachna-0320](https://github.com/Uttam1225)
 
 ---
 
